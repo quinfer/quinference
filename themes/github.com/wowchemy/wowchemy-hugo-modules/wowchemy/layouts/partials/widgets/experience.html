@@ -1,6 +1,7 @@
 {{ $ := .root }}
 {{ $page := .page }}
 {{ $columns := $page.Params.design.columns | default "2" }}
+{{ $dateFormat := $page.Params.date_format | default "January 2006" }}
 
 <!-- Experience widget -->
 <div class="col-12 {{if eq $columns "2"}}col-lg-8{{end}}">
@@ -46,9 +47,9 @@
                 {{- with .company_url}}<a href="{{.}}" target="_blank" rel="noopener">{{end}}{{.company | markdownify | emojify}}{{with .company_url}}</a>{{end -}}
               </div>
               <div class="text-muted exp-meta">
-                {{ (time .date_start).Format ($page.Params.date_format | default "January 2006") }} –
+                {{ (time .date_start).Format (.date_start_format | default $dateFormat) }} –
                 {{ if .date_end}}
-                  {{ (time .date_end).Format ($page.Params.date_format | default "January 2006") }}
+                  {{ (time .date_end).Format (.date_end_format | default $dateFormat) }}
                 {{else}}
                   {{ i18n "present" | default "Present" }}
                 {{end}}

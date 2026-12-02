@@ -15,7 +15,7 @@ date_format = "Jan 2006"
 # Experiences.
 #   Add/remove as many `[[experience]]` blocks below as you like.
 #   Required fields are `title`, `company`, and `date_start`.
-#   Leave `date_end` empty if it's your current employer.
+#   Leave `date_end` empty for a current role. Use a year-only display format where the month is unconfirmed.
 #   Begin/end multi-line descriptions with 3 quotes `"""`.
 
 [[experience]]
@@ -28,7 +28,7 @@ date_format = "Jan 2006"
   description = ""
 
 [[experience]]
-  title = "Professor of Finance & Financial Technology"
+  title = "Professor of Finance and Financial Technology"
   company = "Ulster University Business School"
   company_url = "https://www.ulster.ac.uk/faculties/ulster-university-business-school"
   location = "Belfast"
@@ -37,46 +37,44 @@ date_format = "Jan 2006"
   description = ""
 
 [[experience]]
-  title = "Senior Lecturer in Finance & Financial Technology"
+  title = "Senior Lecturer in Finance, Technology and Data Science"
   company = "Queen's University Belfast"
-  company_url = "https://pure.qub.ac.uk/en/persons/barry-quinn"
   location = "Belfast"
   date_start = "2020-09-01"
-  date_end = "2024-05-31"
+  date_start_format = "2006"
+  date_end = "2025-05-31"
   description = ""
 
 [[experience]]
   title = "Lecturer in Finance"
   company = "Queen's University Belfast"
-  company_url = "https://pure.qub.ac.uk/en/persons/barry-quinn"
   location = "Belfast"
   date_start = "2010-09-01"
   date_end = "2020-08-31"
+  date_start_format = "2006"
+  date_end_format = "2006"
   description = ""
 
 [[experience]]
-  title = "Retraining as an academic"
-  company = "Queen's University Belfast and RMIT Melbourne"
-  date_start = "2006-01-01"
-  date_end = "2010-08-31"
-  description = ""
-
-[[experience]]
-  title = "Senior Liquidity Manager"
-  company = "Henderson Global Investors (now Janus Henderson)"
+  title = "Liquidity Manager"
+  company = "Henderson Global Investors"
   company_url = ""
   location = "London"
   date_start = "1998-01-01"
   date_end = "2004-01-01"
-  description = "Forex risk trading and liquidity management for fund management."
+  date_start_format = "2006"
+  date_end_format = "2006"
+  description = ""
 
 [[experience]]
-  title = "Financial Consultant"
-  company = "City Financial"
+  title = "Financial Adviser"
+  company = "City Financial Partners"
   company_url = ""
   location = "London"
   date_start = "1995-09-01"
   date_end = "1998-01-01"
-  description = "Wealth management and consulting."
+  date_start_format = "2006"
+  date_end_format = "2006"
+  description = ""
 
 +++

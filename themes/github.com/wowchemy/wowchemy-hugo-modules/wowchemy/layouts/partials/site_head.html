@@ -195,7 +195,7 @@
   {{ end }}
 
   {{ if site.Home.OutputFormats.Get "WebAppManifest" }}
-    <link rel="manifest" href="{{ "index.webmanifest" | relLangURL }}" />
+    <link rel="manifest" href="{{ "manifest.webmanifest" | relLangURL }}" />
   {{ end }}
 
   <link rel="icon" type="image/png" href="{{ (partial "functions/get_icon" 32).RelPermalink }}" />

@@ -2,13 +2,13 @@
 title: Barry Quinn
 superuser: true
 
-role: Professor of Finance & Financial Technology, Director, Centre for Finance and Responsible Technology
+role: Professor of Finance and Financial Technology, Director, Centre for Finance and Responsible Technology
 
 organizations:
 - name: Ulster University Business School
   url: "https://www.ulster.ac.uk/faculties/ulster-university-business-school"
 
-bio: "Professor of Finance & Financial Technology and Director, Centre for Finance and Responsible Technology, Ulster University. Chartered Statistician working on applied statistics, AI, and evidence for markets and regulation."
+bio: "Professor of Finance and Financial Technology at Ulster University and Director of the Centre for Finance and Responsible Technology. Chartered Statistician working on financial risk, model evaluation, and regulatory compliance."
 
 interests:
 - Responsible and trustworthy AI in finance
@@ -27,7 +27,7 @@ education:
   - course: MSc Quantitative Finance
     institution: Royal Melbourne Institute of Technology
     year: 2006
-  - course: BSc Accounting and Finance
+  - course: BSc (Hons) Accounting and Finance
     institution: Queen's University Belfast
     year: 1995
 
@@ -44,9 +44,6 @@ social:
 - icon: envelope
   icon_pack: fas
   link: mailto:b.quinn1@ulster.ac.uk
-- icon: github
-  icon_pack: fab
-  link: https://github.com/quinfer
 - icon: orcid
   icon_pack: ai
   link: https://orcid.org/0000-0002-8637-9060
@@ -55,8 +52,8 @@ social:
   link: https://quinfer.github.io/resume/
 ---
 
-I help students prepare for a future shaped by data and technology, teaching them to experiment, to read evidence carefully, and to make decisions they can stand over. I want them to finish their courses able to do the work, but also curious, honest about what they don't yet know, and willing to ask hard questions.
+I am a Chartered Statistician and direct Ulster University's [Centre for Finance and Responsible Technology](https://www.ulster.ac.uk/research/topic/business-and-management/research/centre-for-finance-and-responsible-technology). My research examines how we measure financial risk, evaluate models, and use AI responsibly in regulation. Before academia, I worked as a Liquidity Manager at Henderson Global Investors in London.
 
-As Director of the Centre for Finance and Responsible Technology at Ulster University Business School, I work with industry and policy partners on practical problems in markets, risk, and compliance. Current collaborations include doctoral projects with Funds Axis, Pytillia, and Napier AI, supported by the Department of the Economy.
+I led a UKFin+ study with Funds Axis that compared six AI architectures on investment management rules and identified where automated outputs needed human review. Our ongoing follow-on work uses large language models and ontology learning to build source-linked knowledge graphs from FCA Handbook provisions. [Completed UKFin+ case study](https://ukfin.network/feasibility-project-leveraging-artificial-intelligence-to-enhance-and-understand-regulatory-compliance-in-the-investment-management-industry/) · [Selected applied work](/research/#selected-applied-work)
 
-My own research sits at the meeting point of finance, statistical inference, and responsible machine learning, looking at markets, risk, and how algorithms behave when they meet regulation. I try to do it the way I teach it: assumptions made explicit, uncertainty taken seriously, and claims kept proportionate to what the evidence will bear.
+At Ulster, I led the 2026 MiniMBA in FinTech and Responsible Data Science. I co-founded and chair the Trading and Investment Group, which launched in 2026. I teach students to test models on real data, read the evidence carefully, and make decisions they can stand over. [Teaching materials](/teaching/)

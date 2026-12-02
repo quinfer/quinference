@@ -10,27 +10,21 @@ header:
 
 I teach finance and data science by having students **do** finance and data science. The courses below are built around real data, working code, and live decisions, not stylised textbook examples where everything fits and nothing breaks. Students run the analysis, watch it fail, and learn to say honestly what the evidence does and does not support. Rigour, intellectual humility, and the discipline to quantify uncertainty are not separate skills bolted on at the end. They are how the doing is structured.
 
-The materials are open. The labs, the slides, the trading platform, and the companion textbooks are all on the public web so that anyone, student or otherwise, can try the same exercises in their own time.
+I make selected labs, slides, simulations, and textbooks available online so readers can try the exercises in their own time.
 
 ## Current teaching at Ulster University
 
-### FIN306: FinTech and Data Science
+### FIN306 Financial Data Science
 
 **Undergraduate core module** taught as an applied statistical science. Students fit models on real financial data, watch them overfit, fix them, and write up what they can and cannot conclude. The course confronts the replication crisis directly and asks students to be explicit about what their analyses establish.
 
-**Open companion textbook:** *[Statistical Science for Finance: Rigorous Methods for Technology-Enabled Markets](https://quinfer.github.io/financial-data-science/)* (published May 2026). Covers return predictability, volatility modelling, factor models, and machine learning for cross-sectional analysis, with emphasis on signal versus noise, walk-forward validation, and intellectual humility about prediction in noisy markets. All labs, slides, and datasets are open access.
+**Open companion textbook:** *[Statistical Science for Finance: Rigorous Methods for Technology-Enabled Markets](https://financialdatascience.co.uk/)* (published May 2026). Covers return predictability, volatility modelling, factor models, and machine learning for cross-sectional analysis, with emphasis on signal versus noise, walk-forward validation, and intellectual humility about prediction in noisy markets. All labs, slides, and datasets are open access.
 
-### MiniMBA: FinTech and Data Science
+### MiniMBA in FinTech and Responsible Data Science
 
-**Three-day intensive** (15 credits, level 7, BMG850) combining economic reasoning with validation-first data science. Not a course in building trading bots; a course in making **disciplined, evidence-based judgements** about models, data, and deployment.
+I led the 2026 cohort at Ulster's Magee campus. The DfE-supported programme ran over four days, including one online day. Participants examined the economics of FinTech, tested models for overfitting and unreliable backtests, and considered when AI-assisted compliance calls for human review. The compliance session drew on the completed UKFin+ study with Funds Axis. [UKFin+ case study](https://ukfin.network/feasibility-project-leveraging-artificial-intelligence-to-enhance-and-understand-regulatory-compliance-in-the-investment-management-industry/)
 
-**Programme site:** [quinfer.github.io/minimba](https://quinfer.github.io/minimba/)
-
-**Day 1.** The economics of FinTech: cost puzzle, platform business models, the economics of prediction.  
-**Day 2.** Responsible data science: validation discipline, overfitting, backtest reliability, walk-forward testing, survivorship bias, and an LLM-as-critic exercise.  
-**Day 3.** AI in finance: a real case study (the UKFin+ project) on AI for regulatory compliance, lexical drift, the confidence trap, and graduated automation.
-
-Slides, labs, and Colab notebooks are all served from the programme site.
+Ulster lists its next delivery as the Mini MBA in FinTech and Responsible Artificial Intelligence. [Current programme information](https://www.ulster.ac.uk/funded-postgrad-places/mini-mba-fintech)
 
 ### TickLab: a trading simulation platform for the classroom
 
@@ -50,12 +44,11 @@ Two pedagogical projects I helped kick-start while at Queen's:
 
 - **Q-RaP (Queen's Management School Remote analytics Platform)** was a high-performance cloud stack (RStudio Team on Azure) for open-science analytics, launched in 2021 for postgraduate teaching. It was retired when I moved to Ulster and is no longer documented as a standalone page here.
 
-- **[Queen's Student Managed Fund (QSMF)](smf/)** is a real-money investment portfolio managed by students. Established in 2014 (virtual) and transitioned to real money in 2015 with alumni support. Leadership was shared with Alan Hanna and Aine Gallagher, who took the fund forward in later years as I stepped away to develop the [Finance and AI Research (FAIR) lab](https://www.qub.ac.uk/schools/queens-business-school/research/finance/) at Queen's. Grounded in experiential learning, professionalism, and corporate engagement. The archive includes annual reports and student testimonials.
+- **[Queen's Student Managed Fund (QSMF)](/smf/)** is a real-money investment portfolio managed by students. Established in 2014 (virtual) and transitioned to real money in 2015 with alumni support. Leadership was shared with Alan Hanna and Aine Gallagher, who took the fund forward in later years as I stepped away to develop the [Finance and AI Research (FAIR) lab](https://www.qub.ac.uk/schools/queens-business-school/research/finance/) at Queen's. Grounded in experiential learning, professionalism, and corporate engagement. The archive includes annual reports and student testimonials.
 
 ## Open educational resources
 
-- Quinn, Barry (2026). *Statistical Science for Finance: Rigorous Methods for Technology-Enabled Markets.* Open textbook and companion for FIN306, Ulster University Business School. [quinfer.github.io/financial-data-science](https://quinfer.github.io/financial-data-science/)
-- Quinn, Barry (2026). *MiniMBA: FinTech and Data Science.* Programme materials (slides, labs, Colab notebooks). [quinfer.github.io/minimba](https://quinfer.github.io/minimba/)
+- Quinn, Barry (2026). *Statistical Science for Finance: Rigorous Methods for Technology-Enabled Markets.* Open textbook and companion for FIN306, Ulster University Business School. [Companion textbook](https://financialdatascience.co.uk/)
 - *TickLab.* Web-based trading simulation platform for teaching market microstructure. [www.ticklab.co.uk](https://www.ticklab.co.uk) (in development).
 
 ## Publications

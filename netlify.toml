@@ -50,3 +50,14 @@ HUGO_ENV = 'production'
   from = "/qrap/"
   to = "/teaching/#teaching-innovations-archived-from-qub"
   status = 301
+
+# Send earlier CV URLs to the current downloadable CV.
+[[redirects]]
+  from = "/media/cv.pdf"
+  to = "https://quinfer.github.io/resume/index.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/media/Barry_Quinn_PhD_CStat_-_Applied_Statistician_in_Finance.pdf"
+  to = "https://quinfer.github.io/resume/index.pdf"
+  status = 301
