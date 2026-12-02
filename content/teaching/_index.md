@@ -20,11 +20,11 @@ I make selected labs, slides, simulations, and textbooks available online so rea
 
 **Open companion textbook:** *[Statistical Science for Finance: Rigorous Methods for Technology-Enabled Markets](https://financialdatascience.co.uk/)* (published May 2026). Covers return predictability, volatility modelling, factor models, and machine learning for cross-sectional analysis, with emphasis on signal versus noise, walk-forward validation, and intellectual humility about prediction in noisy markets. All labs, slides, and datasets are open access.
 
-### MiniMBA in FinTech and Responsible Data Science
+### Mini MBA in FinTech and Responsible AI
 
 I led the 2026 cohort at Ulster's Magee campus. The DfE-supported programme ran over four days, including one online day. Participants examined the economics of FinTech, tested models for overfitting and unreliable backtests, and considered when AI-assisted compliance calls for human review. The compliance session drew on the completed UKFin+ study with Funds Axis. [UKFin+ case study](https://ukfin.network/feasibility-project-leveraging-artificial-intelligence-to-enhance-and-understand-regulatory-compliance-in-the-investment-management-industry/)
 
-Ulster lists its next delivery as the Mini MBA in FinTech and Responsible Artificial Intelligence. [Current programme information](https://www.ulster.ac.uk/funded-postgrad-places/mini-mba-fintech)
+[Current programme information](https://www.ulster.ac.uk/funded-postgrad-places/mini-mba-fintech)
 
 ### TickLab: a trading simulation platform for the classroom
 
