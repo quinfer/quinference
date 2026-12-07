@@ -48,6 +48,7 @@ Full list on the [résumé](https://quinfer.github.io/resume/).
 
 - **Birem, Abidi Perier, Quinn & Kearney**. Transformer-based sentiment analysis for stock market crash risk. Working paper.
 - **Dai, Quinn, Kearney & Wang**. Signal amplification and strategic deterrence in market surveillance. Working paper.
+- **Dai et al.** FMISD: Fine-grained Multi-Scale Modeling for Inexact Supervised Anomaly Detection of Time Series. Revised manuscript resubmitted to *IEEE Transactions on Cybernetics* on 5 December 2026.
 - **Quinn, Sheenan & Zhang** (2025). Regulatory reach or regulatory arbitrage? Basel III’s cross-border transmission through foreign bank subsidiaries. Centre for Responsible Banking & Finance Working Paper 25-017.
 - **Kearney, Quinn & Pramanick**. Innovation signals and strategic exits: How technological readiness shapes outcomes in computational approaches to financial regulation. Working paper.
 - **Hannon, French, Quinn & O'Hagan**. Geospatial modeling of vehicle crime in Northern Ireland using computer vision to identify environmental factors. Under revision.
