@@ -35,7 +35,7 @@ Three strands recur across my research programme:
 
 - **Dai, Quinn, Kearney, Liu, Spence, Rafferty & Wang** (2026). [Detecting market manipulation with dual-branch self-supervised learning: A unified framework integrating frequency-informed anomaly synthesis and domain-specific features.](https://doi.org/10.1016/j.ipm.2026.104961) *Information Processing & Management*, 104961.
 - **Peng, McKillop, Quinn & Liu** (2025). [Modeling and predicting failure in US credit unions.](https://doi.org/10.1016/j.ijforecast.2024.12.004) *International Journal of Forecasting*, 41(3), 1237–1259.
-- **Wang, Dai, Spence, Rafferty, Quinn & Huang** (2025). TDSRL: Time series dual self-supervised representation learning for anomaly detection from different perspectives. *IEEE Internet of Things Journal*.
+- **Dai, Spence, Rafferty, Quinn, Huang & Wang** (2025). [TDSRL: Time series dual self-supervised representation learning for anomaly detection from different perspectives.](https://doi.org/10.1109/JIOT.2025.3577931) *IEEE Internet of Things Journal*, 12(17), 35078–35096.
 - **Liu et al.** (2024). Evolutionary multi-objective optimisation for large-scale portfolio selection with both random and uncertain returns. *IEEE Transactions on Evolutionary Computation* (ABS4).
 - **Quinn, Gallagher & Kuosmanen** (2023). [Lurking in the shadows: The impact of CO₂ emissions target setting on carbon pricing in the Kyoto agreement period.](https://www.sciencedirect.com/science/article/pii/S0140988322004674) *Energy Economics* (ABS3).
 - **Bouri, Quinn, Sheenan & Tang** (2024). Investigating extreme linkage topology in the aerospace and defence industry. *International Review of Financial Analysis* (ABS3).
@@ -47,13 +47,13 @@ Full list on the [résumé](https://quinfer.github.io/resume/).
 ## Working papers and preprints
 
 - **Birem, Abidi Perier, Quinn & Kearney**. Transformer-based sentiment analysis for stock market crash risk. Working paper.
-- **Dai, Quinn, Kearney & Wang**. Signal amplification and strategic deterrence in market surveillance. Working paper.
+- **Dai, Quinn, Kearney, Wang & Liu**. Signal amplification and strategic deterrence in market surveillance. Working paper.
 - **Dai et al.** FMISD: Fine-grained Multi-Scale Modeling for Inexact Supervised Anomaly Detection of Time Series. Revised manuscript resubmitted to *IEEE Transactions on Cybernetics* on 5 December 2026.
-- **Quinn, Sheenan & Zhang** (2025). Regulatory reach or regulatory arbitrage? Basel III’s cross-border transmission through foreign bank subsidiaries. Centre for Responsible Banking & Finance Working Paper 25-017.
+- **Quinn, Sheenan & Zhang** (2026). Regulatory reach or regulatory arbitrage? Basel III’s cross-border transmission through foreign bank subsidiaries. Presented at the Irish Academy of Finance, May 2026. An earlier version appeared as Centre for Responsible Banking & Finance Working Paper 25-017.
 - **Kearney, Quinn & Pramanick**. Innovation signals and strategic exits: How technological readiness shapes outcomes in computational approaches to financial regulation. Working paper.
 - **Hannon, French, Quinn & O'Hagan**. Geospatial modeling of vehicle crime in Northern Ireland using computer vision to identify environmental factors. Under revision.
 - **Quinn** (2025). Hierarchical flag classification through economic domain knowledge: A vision transformer approach for cultural symbol recognition. MSc thesis and reproducible research codebase ([economic-flag-classification](https://github.com/quinfer/economic-flag-classification)); manuscript for journal submission in preparation.
-- **Quinn & Gallagher**. Great expectations: Managerial turnover and market expectation in association football. Working paper.
+- **Gallagher & Quinn**. Adaptive multi-horizon performance evaluation in replacement decisions. Under review at the *European Journal of Operational Research*.
 - **Quinn** (2023). Explaining AI in finance: Past, present, prospects. [arXiv:2306.02773](https://doi.org/10.48550/arXiv.2306.02773).
 - **Quinn** (2022). Teaching open science analytics in the age of financial technology. [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4019430).
 
@@ -74,5 +74,5 @@ Earlier commissioned work (Phoenix Natural Gas demand forecasting, Northern Irel
 
 Two R packages listed on Zenodo and in the résumé software section:
 
-- **tsfe** — Time series econometrics ([doi:10.5281/zenodo.6376113](https://doi.org/10.5281/zenodo.6376113), 2022).
-- **fml** — Financial machine learning ([doi:10.5281/zenodo.6376114](https://doi.org/10.5281/zenodo.6376114), 2020).
+- **tsfe** — Time series econometrics ([doi:10.5281/zenodo.6379861](https://doi.org/10.5281/zenodo.6379861), version 0.0.2, 2022).
+- **fml** — Financial machine learning ([doi:10.5281/zenodo.6379925](https://doi.org/10.5281/zenodo.6379925), version 0.0.4, 2022).
