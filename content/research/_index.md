@@ -46,6 +46,7 @@ Full list on the [résumé](https://quinfer.github.io/resume/).
 
 ## Working papers and preprints
 
+- **How Does Climate Risk Become Credit Risk?** Joint work with Yassine Bakkar, Sami Ben Jabeur, Weilong Liu, Olivia Peng and Wenwen Sun. Submitted to the *Journal of Financial Stability* in December 2026.
 - **Birem, Abidi Perier, Quinn & Kearney**. Transformer-based sentiment analysis for stock market crash risk. Working paper.
 - **Dai, Quinn, Kearney, Wang & Liu**. Signal amplification and strategic deterrence in market surveillance. Working paper.
 - **Dai et al.** FMISD: Fine-grained Multi-Scale Modeling for Inexact Supervised Anomaly Detection of Time Series. Revised manuscript resubmitted to *IEEE Transactions on Cybernetics* on 5 December 2026.
